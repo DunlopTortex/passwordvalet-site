@@ -36,7 +36,7 @@
   <p>Everything you put in Password Valet is stored in an encrypted vault on your device: passwords, passkeys, two-factor codes, notes, cards, attachments and tags.</p>
   <ul>
     <li>The vault is encrypted with a key made from your master password and your Secret Key. Neither is ever stored in the vault, in the cloud or anywhere we can reach.</li>
-    <li>The contents are sealed with AES-256-GCM and XChaCha20-Poly1305, so without both secrets the vault can't be read, by us or anyone else.</li>
+    <li>The contents are sealed twice, with two independent, industry-standard ciphers, so without both secrets the vault can't be read, by us or anyone else.</li>
     <li>We can't recover your master password or your data if you lose them.</li>
   </ul>
 
